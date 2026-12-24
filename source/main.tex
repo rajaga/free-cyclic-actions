@@ -1,0 +1,432 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.12in,headheight=15pt,headsep=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{183348}
+\definecolor{sea}{HTML}{006461}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={A free Q/Z-action on a closed five-manifold without circle symmetry},
+ pdfauthor={Arun Rajagopalan}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{Arun Rajagopalan}}
+\fancyhead[R]{\small\textcolor{ink}{Free cyclic actions without circle symmetry}}
+\fancyfoot[L]{\footnotesize\textcolor{sea}{PREPRINT v1 \quad 24 DECEMBER 2026 \quad NOT PEER REVIEWED}}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{first}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\setlength{\parindent}{1.35em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\clubpenalty=10000 \widowpenalty=10000
+\newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}\newcommand{\T}{\mathbb T}
+\newcommand{\D}{\Q/\Z}
+\DeclareMathOperator{\Out}{Out}
+\newtheorem{thm}{Theorem}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\begin{document}
+\thispagestyle{first}
+\begin{center}
+{\LARGE\bfseries\color{ink} A free $\D$-action on a closed five-manifold\\[4pt]
+without circle symmetry\par}
+\medskip
+{\large Arun Rajagopalan}\quad\href{https://orcid.org/0000-0001-7245-0420}{\small ORCID 0000-0001-7245-0420}
+\end{center}
+\begin{abstract}
+We construct a closed smooth five-manifold on which the discrete group
+$\D$ acts freely by diffeomorphisms, although the manifold admits no
+effective continuous circle action. We move a gluing disk around a
+framed loop in a family of connected sums. Compatible roots of the loop
+give a tower of cyclic coverings whose deck transformations agree on
+the original manifold. A degree-one map to the five-torus and the
+trivial center of the fundamental group exclude circle actions. The
+resulting action is faithful on the fundamental group up to inner
+automorphisms and trivial on integral cohomology.
+\end{abstract}
+
+\section{The question and the result}
+The cyclic subgroups of the circle fit together. For example, rotation
+by a sixth of a turn squares to rotation by a third of a turn and cubes
+to a half-turn. If a manifold admits free cyclic actions of every order,
+there is no such compatibility built into the hypothesis. Even if the
+actions do fit together in this way, must the manifold admit an effective
+circle action? The following construction gives a negative answer.
+
+\begin{thm}\label{main}
+There is a closed, connected, oriented smooth five-manifold $M$ with a
+free action of the discrete group $\D$ by diffeomorphisms and no
+effective continuous $S^1$-action. The homomorphism
+$\D\to\Out(\pi_1 M)$ is injective, while the action on $H^*(M;\Z)$ is trivial.
+\end{thm}
+
+\begin{cor}\label{finite}
+On the same $M$, every finite cyclic group acts freely and smoothly.
+\end{cor}
+\begin{proof}
+Restrict the action to $(\frac1n\Z)/\Z$ for each $n\geq 1$.
+\end{proof}
+
+\paragraph{Origin and earlier announcement.}
+I thank \texttt{@nihilunbounded} for asking on 10 December 2026 for
+the finite cyclic conclusion together with the exclusion of effective
+circle actions, even those with stabilizers \cite{TopologyProblem2026}.
+On the same day R.~Narkaj (\texttt{@NarkajR}) posted an image announcing
+a closed connected oriented smooth five-manifold with a free discrete
+$\D$-action and no effective continuous circle action \cite{Narkaj2026}.
+The image gives the statement without a construction. I make no claim of priority. I posted the
+finite cyclic argument on 13 December in India (12 December UTC)
+\cite{RajagopalanReply2026}. I first learned of Narkaj's announcement
+on 24 December 2026, after the original proof and the compatible-action
+addendum dated 13 December had been written.
+
+\paragraph{Conventions.}
+We identify $\D$ with the torsion subgroup of $\R/\Z$, but give it the
+discrete topology. Freeness means that each nonidentity element moves
+every point. We impose no proper discontinuity condition. For the
+circle itself we use its ordinary topology, and effectiveness means
+that only the identity acts trivially on the whole manifold.
+
+\newpage
+\section{Related work and strategy}
+\paragraph{From finite cyclic groups to the rational circle.}
+Weinberger \cite[p.~450]{W87} proved that a closed simply connected
+manifold of even dimension admitting free cyclic actions of every order
+also admits a free $\D$-action. His theorem does not prescribe its
+restrictions. Our manifold has odd dimension and nontrivial fundamental
+group. Manevitz and Weinberger \cite{MW96} obtained an effective
+$\D$-action from effective cyclic actions with a common Lipschitz bound.
+Imamura \cite{I22} extended the argument to direct systems of torsion
+groups. Separate smooth actions on a compact manifold need not come
+with a common Lipschitz bound.
+
+Manevitz and Weinberger \cite[p.~153, item (2) and the following remark]{MW96}
+also describe a free $\D$-action on a product with $\R^3$ and give an
+obstruction to fixed-point-free circle actions. They explicitly
+anticipate a compact example. Theorem~\ref{main} gives a compact example
+in which even circle actions with fixed points are excluded if effective.
+
+\paragraph{Large cyclic actions without circle symmetry.}
+Positive discrete degree of symmetry in the sense of Mundet i Riera
+\cite{M26} requires effective cyclic actions of unbounded order.
+Cappell, Weinberger and Yan \cite[Section 2]{CWY13} constructed closed
+aspherical manifolds with nontrivial fundamental group center and no
+nontrivial circle action. Van Limbeek \cite[Remark 1.3]{vL17} records
+Weinberger's observation about a degree-three self-cover. Mundet i Riera
+\cite[Theorem 1.11 and Section 13]{M26} proves the existence of regular
+self-covers of every odd degree for these examples. Pullback from the
+circle gives cyclic deck groups, hence free cyclic actions. See also
+\cite[Theorem 3.7]{M24}. This argument leaves the even orders open.
+
+\paragraph{Strategy.}
+Write $S^1=\R/\Z$ and $\T^j=\R^j/\Z^j$. We will construct bundles over
+$S^1$ with fiber $X\#\T^4$. A loop of frames in $X$ specifies the
+motion of the gluing disk. Its projection to $X$ must have infinite
+order in $\pi_1 X$ to force the center calculation below. At the same
+time the framed loop must have roots of all factorial orders, compatible
+from one level to the next. Squaring the lifts of rational elements
+achieves both requirements.
+
+The quotient manifolds may vary with the order. All finite initial
+segments of the resulting tower give iterated free actions in the
+terminology of Daura Serrano \cite[Definition 1.12]{Daura25}.
+To obtain compatible actions on $M$ itself, we identify each composite
+cover as a pullback from the circle. This also fixes the choice of
+generators. Finally, a collapse onto $\T^5$ puts $M$ within the scope of
+the classical obstruction to circle actions on hypertoral manifolds.
+
+\section{Framed loops and connected sums}
+\subsection{Compatible roots}
+Choose a finitely presented group $G$ containing the additive group
+$\Q$. Existence follows from Higman \cite{Higman61}, and Belk, Hyde
+and Matucci \cite{BHM22} give an explicit example. Put $A=G*\Z$.
+Both factors are nontrivial, so the free product normal form gives
+$Z(A)=1$. Realize $A$ as the fundamental group of a closed connected
+oriented smooth four-manifold $X$, for instance by the handle
+construction in \cite[Theorem 1.23]{Calegari19}.
+
+Fix a Riemannian metric on $X$ and a base frame in its oriented
+orthonormal frame bundle $P$. The homotopy exact sequence gives
+\[
+ \pi_1(SO(4))\longrightarrow\pi_1(P)\xrightarrow{q} A\longrightarrow 1 .
+\]
+The kernel $K$ of $q$ has order at most two because
+$\pi_1(SO(4))\cong\Z/2$. Conjugation preserves $K$ and fixes its
+identity, so $K$ is central.
+
+Write $d_k=k!$ for $k\geq1$ and let $a_k\in A$ be the image of
+$1/d_k\in\Q$, using multiplicative notation in $A$. Choose arbitrary
+lifts $b_k\in\pi_1(P)$ of $a_k$. Since $a_{k+1}^{k+1}=a_k$, there is
+$z_k\in K$ with $b_{k+1}^{k+1}=b_kz_k$. Consequently
+\begin{equation}\label{roots}
+ (b_{k+1}^2)^{k+1}=(b_kz_k)^2=b_k^2 .
+\end{equation}
+This removes the framing ambiguity even when $k+1$ is even. Choose
+smooth based loops $\lambda_k$ representing $b_k^2$. In particular the
+projection of $\lambda_1$ represents $a_1^2$, of infinite order.
+
+\subsection{The moving disk}
+We use fiberwise connected sum along sections, as in
+\cite[Section 7]{Konno21}. Related constructions include dragging a
+summand in dimension six \cite[Chapter 10, Proposition 10.2]{Friedrich17}
+and point pushing via monodromy \cite[Section 3]{PT22}. Here the
+parametrization of the whole disk matters.
+
+Let $D_r\subset\R^4$ be the closed radius-$r$ disk. Choose $2\varepsilon$
+below the injectivity radius of $X$ and small enough for an oriented
+chart $j:D_{2\varepsilon}\to\T^4$ extending beyond the disk. Set
+$B_r=j(D_r)$ and $p=j(0)$. For a smooth loop of frames
+$\mu(t)=(\gamma(t),L_t)$ define
+\[
+ e_\mu(v,t)=\bigl(\exp_{\gamma(t)}(L_t v),t\bigr),
+ \qquad (v,t)\in D_{2\varepsilon}\times S^1.
+\]
+This is an embedding into $X\times S^1$. Each disk embeds, and the
+second coordinate separates different parameters even when $\gamma$
+crosses itself.
+
+Remove the interiors of $e_\mu(D_\varepsilon\times S^1)$ and
+$B_\varepsilon\times S^1$ from $X\times S^1$ and $\T^4\times S^1$,
+respectively. Using one fixed orthogonal reflection $R$ of $\R^4$,
+identify the boundaries by
+\begin{equation}\label{glue}
+ e_\mu(v,t)\sim (j(Rv),t),\qquad |v|=\varepsilon .
+\end{equation}
+Use radial collars for the smooth structure. The reflection reverses
+boundary orientation, so the resulting $M(\mu)$ is closed and oriented.
+The projection to $t$ is a smooth bundle with connected fiber
+$X\#\T^4$. Indeed, over a small interval the moving parametrized disk
+can be straightened by isotopy extension \cite[Chapter 8, Section 1]{Hirsch76}.
+
+\begin{lem}\label{vertical}
+Homotopic smooth loops of frames give bundles isomorphic over the identity
+of $S^1$, by a diffeomorphism equal to the identity on the torus piece.
+\end{lem}
+\begin{proof}
+Smooth a homotopy relative to its ends. Write $e_{s,t}(v)$ for the
+$X$-coordinate of the moving disk at homotopy time $s$ and base point
+$t$. On its image prescribe the time-dependent vector field
+\[
+ V_s(e_{s,t}(v),t)=\bigl(\chi(|v|)\partial_s e_{s,t}(v),0\bigr),
+\]
+where $\chi$ is smooth, equals one up to $3\varepsilon/2$, and vanishes
+near $2\varepsilon$. The inverse disk coordinates vary smoothly and
+the cutoff is constant near zero. Extension by zero gives a smooth
+vertical field on $X\times S^1$. Compactness gives a flow for the full
+interval. Uniqueness carries every point with $|v|\leq3\varepsilon/2$
+along its prescribed path with $v,t$ fixed. Thus the flow respects the
+parametrization throughout a collar of the seam in \eqref{glue} and
+glues smoothly to the identity on the other piece.
+\end{proof}
+
+\section{One action on the original manifold}
+Let $E_k=M(\lambda_k)$, write $f_k:E_k\to S^1$ for the projection,
+and fix $M=E_1$. For $j\geq1$ put $p_j(t)=jt$. Pulling $E_{k+1}$
+back by $p_{k+1}$ replaces the framed loop by
+$\lambda_{k+1}\circ p_{k+1}$ in both the disk embedding and the
+gluing. This loop represents $(b_{k+1}^2)^{k+1}$, so \eqref{roots}
+and Lemma~\ref{vertical} give a bundle isomorphism
+\[
+ B_k=(f_k,q_k): E_k \xrightarrow{\ \cong\ }
+ \{(u,z)\in S^1\times E_{k+1}:(k+1)u=f_{k+1}(z)\}.
+\]
+Here $q_k:E_k\to E_{k+1}$ is obtained by projection to $z$. It is a
+$(k+1)$-sheeted covering with $f_{k+1}q_k=p_{k+1}f_k$.
+
+\begin{lem}\label{composite}
+Set $Q_1=\mathrm{id}_M$ and $Q_{k+1}=q_k Q_k$. For every $k$ the map
+\[
+ D_k=(f_1,Q_k): M\longrightarrow
+ P_k=\{(t,y)\in S^1\times E_k:d_k t=f_k(y)\}
+\]
+is a diffeomorphism.
+\end{lem}
+\begin{proof}
+For $k=1$ this is the graph identification. Given the assertion at
+level $k$, the inverse at level $k+1$ is
+\[
+ (t,z)\longmapsto D_k^{-1}\bigl(t,B_k^{-1}(d_k t,z)\bigr).
+\]
+Indeed $(k+1)d_k t=f_{k+1}(z)$, so the inner inverse yields the unique
+$y$ with $f_k(y)=d_k t$ and $q_k(y)=z$. The outer inverse then yields
+the unique $x$ with $f_1(x)=t$ and $Q_k(x)=y$. Both operations are smooth.
+\end{proof}
+
+\begin{prop}\label{compatible}
+There is a free action $r\mapsto T_r$ of the discrete group $\D$ on $M$
+by diffeomorphisms. For each $k$, the subgroup
+$C_k=(\frac{1}{d_k}\Z)/\Z$ acts as the full deck group of $Q_k$.
+\end{prop}
+\begin{proof}
+For $r\in C_k$, transport $(t,y)\mapsto(t+r,y)$ through $D_k$.
+The resulting diffeomorphism $T_r^{(k)}$ is uniquely characterized by
+\begin{equation}\label{unique}
+ f_1 T_r^{(k)}=f_1+r,\qquad Q_k T_r^{(k)}=Q_k .
+\end{equation}
+The translations act transitively and freely on each fiber of $Q_k$.
+Since $M$ is connected, a deck transformation is determined by the
+image of one point, so these exhaust the deck group.
+
+For $r\in C_k\subset C_{k+1}$, compose the second identity in
+\eqref{unique} with $q_k$. The two defining equations now hold at level
+$k+1$, whence $T_r^{(k)}=T_r^{(k+1)}$ by uniqueness. Write $T_r$ for
+this common map. Every pair of rational classes belongs to some $C_k$,
+where the translations give $T_r T_s=T_{r+s}$ and $T_0=\mathrm{id}$.
+For $r\ne0$ the first identity moves the base coordinate of every point.
+\end{proof}
+
+In particular $T_{1/6}^2=T_{1/3}$ and $T_{1/6}^3=T_{1/2}$ as maps
+on $M$. The pullback description is essential here. Regularity of
+successive covers alone would not even imply regularity of their composite.
+
+\section{The obstruction to circle symmetry}
+\subsection{The center of the fundamental group}
+Let $a=a_1$. Removing either tube interior in \eqref{glue} preserves
+the fundamental group of the ambient product. Indeed the core is an
+embedded circle of codimension four. By relative transversality loops
+and homotopies of loops can avoid it. Radial retraction then carries
+the core complement onto the complement of the open tube.
+
+The common boundary is $S^3\times S^1$. Its fundamental group generator
+follows the parameter circle at a fixed sphere coordinate. Contracting
+that coordinate radially in each original product gives the graph of
+the projected loop representing $a^2$ on the $X$ side and a vertical
+circle on the torus side. Use the radial paths at $t=0$ for change of
+base point. Van Kampen's theorem now gives
+\begin{equation}\label{amalgam}
+ \Gamma=\pi_1 M\cong U*_{C}V,\qquad
+ U=A\times\Z,\quad V=\Z^4\times\Z ,
+\end{equation}
+where $C\cong\Z$ has generator $(a^2,1)$ in $U$ and $(0,1)$ in $V$.
+The last coordinates give injectivity, and each image is proper.
+
+\begin{lem}\label{center}
+The center of $\Gamma$ is trivial.
+\end{lem}
+\begin{proof}
+By the normal form for amalgams \cite[Chapter I, Section 1]{Serre80},
+any $z\notin U$ has a reduced expression
+$u_0v_1u_1\cdots v_\ell u_\ell$, where $\ell\geq1$,
+$v_i\in V\setminus C$, the interior $u_i$ lie in $U\setminus C$,
+and $u_0,u_\ell\in U$. Choose $u\in U$ with
+$u_\ell u u_\ell^{-1}\notin C$. In $zuz^{-1}$ the letters $v_\ell$
+and $v_\ell^{-1}$ on either side of this middle syllable survive
+reduction. Thus $zuz^{-1}\notin U$ and $z$ is not central.
+Interchanging $U,V$ gives $Z(\Gamma)\subseteq U\cap V=C$.
+A central element therefore has the form $(a^{2m},m)$ in $U$.
+Commutation with $A\times\{0\}$ forces $a^{2m}\in Z(A)=1$.
+Since $a$ has infinite order, $m=0$.
+\end{proof}
+
+\subsection{A degree-one map}
+Define $F:M\to\T^4\times S^1$ over the base by sending the punctured
+$X$ piece to $(p,t)$ at time $t$. On the torus side use the identity
+outside $B_{2\varepsilon}$ and put
+\[
+ F(j(rw),t)=\bigl(j(2(r-\varepsilon)w),t\bigr),
+ \qquad |w|=1,\quad\varepsilon\leq r\leq2\varepsilon .
+\]
+At the inner boundary this agrees with the constant fiber map and
+at the outer boundary it agrees with the identity. Hence $F$ is
+continuous. A point outside $B_{2\varepsilon}\times S^1$ has a single
+preimage where $F$ is locally the orientation-preserving identity.
+The local degree formula gives $\deg F=1$.
+
+\begin{prop}\label{nocircle}
+The manifold $M$ admits no effective continuous circle action.
+\end{prop}
+\begin{proof}
+Apply Washiyama and Watabe \cite[Theorem A(2)]{WW83} with both
+dimensions equal to five. The target $\T^5$ is aspherical, and $F$
+induces a nonzero map on top integral cohomology. An effectively
+acting compact connected Lie group must therefore be a torus of rank
+at most the rank of $Z(\pi_1 M)$. Lemma~\ref{center} gives rank zero.
+\end{proof}
+
+This obstruction also follows from Donnelly and Schultz
+\cite[Theorem 2.1]{DS82} or Gottlieb, Lee and {\"O}zayd{\i}n
+\cite[Proposition 3.1]{GLO85}. Only the target needs to be aspherical.
+We give a second proof to make explicit the treatment of fixed points.
+
+\begin{proof}[Alternative proof of Proposition~\ref{nocircle}]
+Let $\phi_t$ be an effective continuous circle action. For a loop
+$\alpha$ at $x$, the square $(s,t)\mapsto\phi_t(\alpha(s))$ shows
+that the orbit loop at $x$ commutes with $[\alpha]$. Consequently every
+orbit loop is null-homotopic by Lemma~\ref{center}.
+
+The half-turn $h=\phi_{1/2}$ is a nonidentity involution isotopic to
+the identity. Lift $F(\phi_t x)-F(x)$ to a continuous function
+$L(x,t)\in\R^5$ on $M\times[0,1]$ with $L(x,0)=0$. Null-homotopy
+gives $L(x,1)=0$. Put $v(x)=L(x,1/2)$. Uniqueness of lifts gives
+\[
+ L(x,1/2+t)=v(x)+L(hx,t)\qquad(0\leq t\leq1/2).
+\]
+Hence $v(hx)=-v(x)$, so $F'(x)=F(x)+v(x)/2$ modulo $\Z^5$ is
+$h$-invariant and homotopic to $F$ by scaling $v$. It has degree one.
+
+For an effective orientation-preserving continuous action of a finite
+group $H$ on a closed connected oriented $m$-manifold $Y$, the
+quotient map $\pi$ satisfies
+\[
+ \pi^*H^m(Y/H;\Z)\subseteq |H|H^m(Y;\Z)
+\]
+by Mundet i Riera \cite[Lemma 4.4]{M26}, generalizing
+\cite[Lemma 2.5]{DS82}. This holds with fixed points. Use the
+cohomology convention of that lemma on the quotient. Since $F'$ factors
+through $M/\langle h\rangle$, its pullback of the orientation class
+is divisible by two, a contradiction.
+\end{proof}
+
+\section{What the action detects}
+\begin{proof}[Completion of the proof of Theorem~\ref{main}]
+Propositions~\ref{compatible} and~\ref{nocircle} give the two existence
+claims. Faithfulness in $\Out(\Gamma)$ follows on each finite subgroup
+from Donnelly and Schultz \cite[Theorem 2.8(i)]{DS82}, since $M$ maps
+with degree one to an aspherical manifold and has centerless fundamental
+group. Here is a direct verification for our tower.
+
+Fix $k$ and identify $\Gamma$ with its image in $\Delta=\pi_1(E_k)$
+under $Q_k$, using compatible base points. Winding around the base
+gives a surjection $w:\Delta\to\Z$ because the fiber is connected.
+By Lemma~\ref{composite}, a loop lifts to a closed loop precisely when
+its winding is divisible by $d_k$. Thus
+$\Gamma=w^{-1}(d_k\Z)$. The deck group $\Delta/\Gamma$ acts on
+$\Gamma$ by outer conjugation, as one sees by projecting a path from
+the base point to its deck translate.
+
+Suppose conjugation by $\delta\in\Delta$ on $\Gamma$ agrees with
+conjugation by $\gamma\in\Gamma$. Then $c=\gamma^{-1}\delta$
+centralizes $\Gamma$, and $c^{d_k}\in\Gamma$. Thus $c^{d_k}$ belongs
+to $Z(\Gamma)=1$. It follows that $d_k w(c)=0$, hence $w(c)=0$
+and $c\in\Gamma$. Therefore $\delta\in\Gamma$. Every nonzero class
+lies in some $C_k$, proving injectivity.
+
+Finally, let $L=H^i(M;\Z)$, a finitely generated abelian group. For
+$m\geq2$ the induced image of $\D$ in $\operatorname{Aut}(L/mL)$
+is finite, abelian and divisible, hence trivial. Indeed multiplication
+by its order is both zero and surjective. Consequently
+$T_r^*\alpha-\alpha\in mL$ for every $m$. The intersection of these
+subgroups is zero by the structure theorem for finitely generated
+abelian groups. This argument applies to any $\D$-action on a finite
+CW complex.
+\end{proof}
+
+\paragraph{Why density does not suffice.}
+Every element of a continuous circle action is homotopic to the
+identity. Here no nonzero rational class acts by a map homotopic to the
+identity. For any fixed Riemannian metric on $M$, a map uniformly closer
+to the identity than the injectivity radius is homotopic to it along
+short geodesics. Thus $T_{1/k!}$ stays uniformly separated from the
+identity as $k\to\infty$, even though $1/k!\to0$ in the usual circle.
+This prevents continuous extension of this particular action.
+Proposition~\ref{nocircle} excludes unrelated circle actions as well.
+
+\clearpage
+\input{disclosure}
+\small
+\raggedright
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
+
+
