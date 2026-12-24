@@ -2,6 +2,8 @@
 
 [Arun Rajagopalan](https://orcid.org/0000-0001-7245-0420) · Preprint v1 · 24 December 2026
 
+**Zenodo DOI (v1)** — [10.5281/zenodo.25593099](https://doi.org/10.5281/zenodo.25593099)
+
 **Correspondence** — [arun.rajagopalan@vidailabs.co.in](mailto:arun.rajagopalan@vidailabs.co.in)
 
 [Read the paper](P001-v1.pdf) · [LaTeX files](source/) · [Bibliography](source/references.bib)
