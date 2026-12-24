@@ -2,6 +2,8 @@
 
 [Arun Rajagopalan](https://orcid.org/0000-0001-7245-0420) · Preprint v1 · 24 December 2026
 
+**Correspondence** — [arun.rajagopalan@vidailabs.co.in](mailto:arun.rajagopalan@vidailabs.co.in)
+
 [Read the paper](P001-v1.pdf) · [LaTeX files](source/) · [Bibliography](source/references.bib)
 
 **Unrefereed, AI-assisted research.** The paper proposes a free action of the discrete group ℚ/ℤ by diffeomorphisms on a closed, connected, oriented smooth five-manifold admitting no effective continuous circle action. The proposed action is faithful on the fundamental group up to inner automorphisms and trivial on integral cohomology. Feedback on the argument and references is welcome.
